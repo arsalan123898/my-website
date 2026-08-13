@@ -1,0 +1,23 @@
+body {
+  background-color: aqua;
+  font-size: 50px;
+  font-weight: bolder;
+  text-align: center;
+  direction: rtl;
+}
+div {
+  width: 300px;
+  height: 60px;
+  background-color: red;
+  margin: auto;
+  color: white;
+}
+div a {
+  color: whitesmoke;
+  text-decoration: none;
+}
+table tr td{
+    background-color: purple;
+    width: 300px;
+    height: 450px;
+}

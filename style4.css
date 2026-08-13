@@ -1,0 +1,30 @@
+body {
+  background-color: lightgreen;
+    font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+    margin: auto;
+  direction: rtl;
+}
+div {
+  width: 300px;
+  height: 20%;
+  margin: auto;
+}
+div a {
+  text-decoration: solid;
+  color: blue;
+}
+table{
+    background-color: lightyellow;
+    height: 100px;
+    width: 900px;
+    border-radius: 30px;
+}
+table tr td a{
+    color: blue;
+    text-decoration: solid;
+}
+table tr td:hover{
+    font-size: 50px;
+}

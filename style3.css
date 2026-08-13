@@ -1,0 +1,20 @@
+body {
+  background-color: orange;
+  direction: rtl;
+  font-size: 40px;
+  font-weight: bold;
+}
+body a {
+  color: blue;
+  display: block;
+  text-align: center;
+}
+body div{
+    font-size: 40px;
+    color: red;
+}
+input button{
+width: 200px;
+height: 30px;
+font-size: 50px;
+}
