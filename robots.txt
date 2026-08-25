@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arsalan123898.github.io/my-website/sitemap.xml
