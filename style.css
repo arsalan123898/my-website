@@ -1,69 +1,220 @@
+:root {
+  --background: #0f172a;
+  --surface: #1e293b;
+  --surface-hover: #334155;
+  --primary: #38bdf8;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+}
+*{
+  box-sizing: border-box;
+}
 body {
-  background-color: skyblue;
+  background-color: var(--background);
   direction: rtl;
-  color: black;
+  color: var(--text);
   margin: 0;
+  font-family: "Vazirmatn", Tahoma, sans-serif;
 }
-.bax {
-  width: 100%;
-  background-color: yellowgreen;
-  text-align: center;
-  overflow: hidden;
+
+.menu {
+  position: sticky;
   top: 0;
-  color: black;
+  z-index: 10;
+  padding: 14px 5%;
+  background-color: rgba(15, 23, 42, 0.92);
+  border-bottom: 1px solid #334155;
+  backdrop-filter: blur(12px);
 }
 
-.bax li {
-  float: right;
-  padding: 5px;
-  list-style-type: none;
-  border: 2px solid black;
-  font-size: 20px;
+.menu li {
+  padding: 10px 16px;
+  border: 1px solid transparent;
   border-radius: 10px;
+  font-size: 15px;
+  transition: 0.25s ease;
 }
 
-.bax ul {
-  text-align: right;
+.menu ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
   margin: 0;
-  border-radius: 10px;
   padding: 0;
+  list-style: none;
 }
+.menu a{
+  color: var(--text);
+  text-decoration: none;
+}
+/* =========================
+   جدول‌ها
+   ========================= */
+
 .tables {
   display: flex;
   direction: rtl;
-  justify-content: flex-start;
-  align-items: flex-start;
-  gap: 0;
+  width: 100%;
   margin: 0;
   padding: 0;
+  gap: 0;
 }
-table {
-  text-align: center;
-  font-size: 20px;
+
+.tables table {
+  flex: 1;
+  width: 20%;
+  min-width: 0;
   margin: 0;
+  text-align: center;
+  font-size: 18px;
   border-collapse: collapse;
 }
-.main-table {
-  background-color: yellowgreen;
+
+
+/* رنگ جدول‌ها */
+
+.main-table,
+.table9,
+.table10,
+.table11,
+.table12 {
+  background-color: var(--surface);
 }
-.table9 {
-  background-color: yellowgreen;
-}
+
+/* سلول‌ها */
+
 table tr td {
   border-radius: 20px;
 }
+/* =========================
+   عکس‌ها
+   ========================= */
+
 table tr td img {
-  width: 265px;
-  height: 160px;
+  width: 100%;
+  height: 12.5vw;
+  object-fit: cover;
   border-radius: 20px;
   display: block;
   margin: auto;
 }
+
+
+/* =========================
+   Hover
+   ========================= */
+
 table tr:hover {
-  background-color: gray;
+  background-color: var(--surface-hover);
 }
+
 table tr td:hover {
-  background-color: olive;
+  background-color: var(--surface-hover);
   border-radius: 20px;
-  opacity: 0.6;
+  opacity: 0.8;
+}
+
+table tr td a {
+  text-decoration: none;
+  color: var(--text);
+}
+
+
+/* منو */
+
+.menu li:hover {
+  border-radius: 12px;
+  font-size: 19px;
+  background-color: var(--surface-hover);
+  opacity: 0.8;
+}
+
+
+/* =========================
+   موبایل
+   ========================= */
+
+@media (max-width: 768px) {
+
+  .tables {
+    flex-wrap: wrap;
+  }
+
+  .tables table {
+    flex: 0 0 50%;
+    width: 50%;
+  }
+
+  table tr td img {
+    height: 31vw;
+  }
+
+  .menu li:hover {
+    color: var(--primary);
+    background: var(--surface);
+    border-color: var(--primary);
+  }
+
+}
+
+/* کارت‌های گالری و چیدمان واکنش‌گرا */
+.gallery {
+  width: min(1200px, 92%);
+  margin: 32px auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.vehicle-card {
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid #334155;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.vehicle-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.35);
+}
+
+.vehicle-card img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.vehicle-card:hover img {
+  transform: scale(1.05);
+}
+
+.card-content { padding: 16px; }
+.card-content h2 { margin: 0 0 14px; font-size: 18px; }
+.download-button {
+  display: inline-block;
+  padding: 9px 14px;
+  border-radius: 9px;
+  background: var(--primary);
+  color: #082f49;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* جلوگیری از پرش اندازه‌ی متن در hover */
+.menu li:hover { font-size: inherit; }
+
+@media (max-width: 900px) {
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .menu ul { flex-wrap: wrap; }
+}
+
+@media (max-width: 560px) {
+  .gallery { grid-template-columns: 1fr; }
+  .vehicle-card img { height: 230px; }
+  .menu li { font-size: 14px; }
 }

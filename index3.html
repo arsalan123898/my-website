@@ -1,18 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="fa" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style3.css" />
-    <title>Document</title>
+    <title>بازخورد</title>
   </head>
-  <body>
-    <a href="index.html">صفحه اصلی</a>
-    <div>
-      <form action="index5.html">
-        نظر خود را در مورد سایت ما وارد کنید : <input type="text" name="content"/>
-        <button type="submit">ارسال</button>
+  <body class="info-page">
+    <main class="info-card">
+      <span class="info-icon">💬</span>
+      <h1>بازخورد شما</h1>
+      <p>نظر یا پیشنهاد خود را برای بهتر شدن سایت با ما در میان بگذارید.</p>
+      <form id="feedbackForm">
+        <label for="feedback">پیام شما</label>
+        <textarea id="feedback" name="content" rows="5" placeholder="اینجا بنویسید..." required></textarea>
+        <button class="primary-button" type="submit">ارسال بازخورد</button>
       </form>
-    </div>
+      <p id="feedbackStatus" role="status"></p>
+      <a class="back-link" href="index.html">بازگشت به صفحه اصلی</a>
+    </main>
+    <script>
+      document.getElementById('feedbackForm').addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const status = document.getElementById('feedbackStatus');
+        try {
+          const body = document.getElementById('feedback').value;
+          const response = await fetch('/api/messages/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ body }) });
+          const result = await response.json();
+          if (!response.ok) throw new Error(result.message);
+          status.textContent = 'بازخورد شما با موفقیت ثبت شد.';
+          event.target.reset();
+        } catch (error) { status.textContent = error.message || 'ثبت پیام انجام نشد.'; }
+      });
+    </script>
   </body>
 </html>

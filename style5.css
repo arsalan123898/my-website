@@ -1,9 +1,9 @@
-body{
-    background-color: pink;
-    font-size: 35px;
-    direction: rtl;
-    text-align: center;
-    margin: auto;
-    font-weight: bold;
-    font-style: italic;
+body {
+  background-color: pink;
+  font-size: 35px;
+  direction: rtl;
+  text-align: center;
+  margin: auto;
+  font-weight: bold;
+  font-style: italic;
 }

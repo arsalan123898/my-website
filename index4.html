@@ -1,20 +1,44 @@
 <!doctype html>
-<html lang="en">
+<html lang="fa" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style4.css" />
-    <title>Document</title>
+    <title>پشتیبانی</title>
   </head>
-  <body>
-    <div>
-      <a href="index.html"> صفحه اصلی </a>
-    </div>
-      <table>
-        <tr>
-          <td>در صورت برخور با هرگونه مشکل</td>
-          <td><a href="index2.html"> اینجا کلیک کنید</a></td>
-        </tr>
-      </table>
+  <body class="info-page">
+    <main class="info-card">
+      <span class="info-icon">🛠️</span>
+      <h1>پشتیبانی</h1>
+      <p>اگر در استفاده از سایت مشکلی دارید، تیم پشتیبانی آماده کمک به شماست.</p>
+      <form id="supportForm">
+        <label for="supportName">نام (اختیاری)</label>
+        <input id="supportName" name="name" type="text" maxlength="100">
+        <label for="supportContact">راه ارتباطی (اختیاری)</label>
+        <input id="supportContact" name="contact" type="text" maxlength="160">
+        <label for="supportBody">پیام شما</label>
+        <textarea id="supportBody" name="body" rows="5" required></textarea>
+        <button class="primary-button" type="submit">ارسال پیام پشتیبانی</button>
+      </form>
+      <p id="supportStatus" role="status"></p>
+      <a class="back-link" href="index.html">بازگشت به صفحه اصلی</a>
+    </main>
+    <script>
+      document.getElementById('supportForm').addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const status = document.getElementById('supportStatus');
+        const form = new FormData(event.target);
+        try {
+          const response = await fetch('/api/messages/support', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.fromEntries(form)) });
+          const result = await response.json();
+          if (!response.ok) throw new Error(result.message);
+          status.textContent = 'پیام شما ثبت شد؛ پس از بررسی پاسخ می‌دهیم.';
+          event.target.reset();
+        } catch (error) { status.textContent = error.message || 'ثبت پیام انجام نشد.'; }
+      });
+    </script>
   </body>
 </html>

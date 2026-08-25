@@ -1,20 +1,459 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style6.css">
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style6.css" />
     <title>Document</title>
-</head>
-<body>
+  </head>
+
+  <body>
     <div class="login-box">
-    <p>برای ورود به سایت و استفاده از پست زمینه اطلاعات زیر را تکمیل کنید</p>
-    <form action="index8.html">
-      <input type="text" placeholder="نام" required />
-      <input type="text" placeholder="نام خوانوادگی" required>
-      <input type="tel" placeholder="شماره تلفن" required>
-      <button type="submit">وورود به سایت </button>
-    </form>
-  </div> 
-</body>
+      <p>
+        برای ورود به سایت و استفاده از پست زمینه های پلاس اطلاعات زیر را تکمیل
+        کنید
+      </p>
+
+      <form action="index7.html">
+        <div class="input-box has-label">
+          <label for="province">استان</label>
+          <input id="province" list="provinces" placeholder="استان" aria-label="استان" required>
+<span class="input-icon" aria-hidden="true">&#x1F4CD;</span>
+          </div>
+    <datalist id="provinces">
+    <option>آذربایجان شرقی</option>
+    <option>آذربایجان غربی</option>
+    <option>اردبیل</option>
+    <option>اصفهان</option>
+    <option>البرز</option>
+    <option>ایلام</option>
+    <option>بوشهر</option>
+    <option>تهران</option>
+    <option>چهارمحال و بختیاری</option>
+    <option>خراسان جنوبی</option>
+    <option>خراسان رضوی</option>
+    <option>خراسان شمالی</option>
+    <option>خوزستان</option>
+    <option>زنجان</option>
+    <option>سمنان</option>
+    <option>سیستان و بلوچستان</option>
+    <option>فارس</option>
+    <option>قزوین</option>
+    <option>قم</option>
+    <option>کردستان</option>
+    <option>کرمان</option>
+    <option>کرمانشاه</option>
+    <option>کهگیلویه و بویراحمد</option>
+    <option>گلستان</option>
+    <option>گیلان</option>
+    <option>لرستان</option>
+    <option>مازندران</option>
+    <option>مرکزی</option>
+    <option>هرمزگان</option>
+    <option>همدان</option>
+    <option>یزد</option>
+    </datalist>
+    <div class="input-box has-label">
+          <label for="city-name">شهر</label>
+          <input id="city-name" list="city" placeholder="شهر" aria-label="شهر" required>
+<span class="input-icon" aria-hidden="true">&#x1F3D9;&#xFE0F;</span>
+          </div>
+<datalist id="city">
+  
+  <option>بجنورد</option>
+<option>شیروان</option>
+<option>اسفراین</option>
+<option>جاجرم</option>
+<option>آشخانه</option>
+<option>فاروج</option>
+ 
+<option>تبریز</option>
+<option>مراغه</option>
+<option>مرند</option>
+<option>میانه</option>
+<option>اهر</option>
+<option>شبستر</option>
+<option>بناب</option>
+<option>سراب</option>
+<option>جلفا</option>
+<option>هریس</option>
+
+<option>ارومیه</option>
+<option>خوی</option>
+<option>مهاباد</option>
+<option>بوکان</option>
+<option>میاندوآب</option>
+<option>سلماس</option>
+<option>نقده</option>
+<option>پیرانشهر</option>
+<option>ماکو</option>
+<option>سردشت</option>
+
+
+<option>اردبیل</option>
+<option>مشگین‌شهر</option>
+<option>پارس‌آباد</option>
+<option>خلخال</option>
+<option>نمین</option>
+<option>گرمی</option>
+<option>نیر</option>
+<option>بیله‌سوار</option>
+
+
+<option>اصفهان</option>
+<option>کاشان</option>
+<option>خمینی‌شهر</option>
+<option>نجف‌آباد</option>
+<option>شاهین‌شهر</option>
+<option>شهرضا</option>
+<option>فلاورجان</option>
+<option>مبارکه</option>
+<option>آران و بیدگل</option>
+<option>گلپایگان</option>
+<option>نطنز</option>
+<option>سمیرم</option>
+
+
+<option>کرج</option>
+<option>نظرآباد</option>
+<option>هشتگرد</option>
+<option>محمدشهر</option>
+<option>ماهدشت</option>
+<option>طالقان</option>
+<option>اشتهارد</option>
+
+
+<option>ایلام</option>
+<option>دهلران</option>
+<option>آبدانان</option>
+<option>مهران</option>
+<option>دره‌شهر</option>
+<option>ایوان</option>
+<option>سرابله</option>
+
+
+<option>بوشهر</option>
+<option>برازجان</option>
+<option>گناوه</option>
+<option>کنگان</option>
+<option>دیر</option>
+<option>جم</option>
+<option>دشتی</option>
+<option>عسلویه</option>
+
+
+<option>تهران</option>
+<option>ری</option>
+<option>کرج</option>
+<option>شهریار</option>
+<option>اسلامشهر</option>
+<option>قدس</option>
+<option>ملارد</option>
+<option>ورامین</option>
+<option>پاکدشت</option>
+<option>قرچک</option>
+<option>دماوند</option>
+<option>رودهن</option>
+<option>پردیس</option>
+<option>پرند</option>
+<option>رباط‌کریم</option>
+<option>شمیرانات</option>
+
+
+<option>شهرکرد</option>
+<option>بروجن</option>
+<option>فارسان</option>
+<option>لردگان</option>
+<option>اردل</option>
+<option>سامان</option>
+<option>فرخ‌شهر</option>
+<option>هفشجان</option>
+<option>کوهرنگ</option>
+
+
+<option>بیرجند</option>
+<option>قائن</option>
+<option>طبس</option>
+<option>فردوس</option>
+<option>نهبندان</option>
+<option>سرایان</option>
+<option>بشرویه</option>
+
+
+<option>مشهد</option>
+<option>نیشابور</option>
+<option>سبزوار</option>
+<option>تربت حیدریه</option>
+<option>قوچان</option>
+<option>کاشمر</option>
+<option>تربت جام</option>
+<option>گناباد</option>
+<option>تایباد</option>
+<option>چناران</option>
+<option>خواف</option>
+<option>درگز</option>
+
+
+
+<option>اهواز</option>
+<option>دزفول</option>
+<option>آبادان</option>
+<option>خرمشهر</option>
+<option>بندر ماهشهر</option>
+<option>بهبهان</option>
+<option>شوش</option>
+<option>شوشتر</option>
+<option>اندیمشک</option>
+<option>ایذه</option>
+<option>مسجدسلیمان</option>
+<option>رامهرمز</option>
+<option>شادگان</option>
+
+
+<option>زنجان</option>
+<option>ابهر</option>
+<option>خرمدره</option>
+<option>قیدار</option>
+<option>طارم</option>
+<option>ماه‌نشان</option>
+
+
+<option>سمنان</option>
+<option>شاهرود</option>
+<option>دامغان</option>
+<option>گرمسار</option>
+<option>مهدی‌شهر</option>
+<option>آرادان</option>
+
+
+<option>زاهدان</option>
+<option>چابهار</option>
+<option>زابل</option>
+<option>ایرانشهر</option>
+<option>سراوان</option>
+<option>خاش</option>
+<option>نیک‌شهر</option>
+<option>کنارک</option>
+<option>راسک</option>
+
+
+<option>شیراز</option>
+<option>مرودشت</option>
+<option>جهرم</option>
+<option>فسا</option>
+<option>کازرون</option>
+<option>لار</option>
+<option>داراب</option>
+<option>آباده</option>
+<option>فیروزآباد</option>
+<option>استهبان</option>
+<option>اقلید</option>
+<option>مهر</option>
+
+
+<option>قزوین</option>
+<option>تاکستان</option>
+<option>آبیک</option>
+<option>الوند</option>
+<option>بوئین‌زهرا</option>
+<option>محمدیه</option>
+
+
+<option>قم</option>
+
+
+<option>سنندج</option>
+<option>سقز</option>
+<option>مریوان</option>
+<option>بانه</option>
+<option>قروه</option>
+<option>کامیاران</option>
+<option>بیجار</option>
+<option>دیواندره</option>
+
+
+<option>کرمان</option>
+<option>رفسنجان</option>
+<option>سیرجان</option>
+<option>جیرفت</option>
+<option>بم</option>
+<option>زرند</option>
+<option>راور</option>
+<option>کهنوج</option>
+<option>بردسیر</option>
+<option>بافت</option>
+<option>شهربابک</option>
+
+
+<option>کرمانشاه</option>
+<option>اسلام‌آباد غرب</option>
+<option>کنگاور</option>
+<option>سنقر</option>
+<option>هرسین</option>
+<option>صحنه</option>
+<option>جوانرود</option>
+<option>پاوه</option>
+<option>سرپل ذهاب</option>
+<option>قصر شیرین</option>
+
+<option>یاسوج</option>
+<option>دهدشت</option>
+<option>گچساران</option>
+<option>لیکک</option>
+<option>سی‌سخت</option>
+<option>دوگنبدان</option>
+
+
+<option>گرگان</option>
+<option>گنبد کاووس</option>
+<option>علی‌آباد کتول</option>
+<option>آق‌قلا</option>
+<option>بندر ترکمن</option>
+<option>کردکوی</option>
+<option>مینودشت</option>
+<option>کلاله</option>
+
+
+<option>رشت</option>
+<option>انزلی</option>
+<option>لاهیجان</option>
+<option>رودسر</option>
+<option>آستارا</option>
+<option>لنگرود</option>
+<option>تالش</option>
+<option>فومن</option>
+<option>صومعه‌سرا</option>
+<option>رودبار</option>
+
+
+<option>خرم‌آباد</option>
+<option>بروجرد</option>
+<option>دورود</option>
+<option>الیگودرز</option>
+<option>کوهدشت</option>
+<option>نورآباد</option>
+<option>ازنا</option>
+<option>الشتر</option>
+
+
+<option>ساری</option>
+<option>بابل</option>
+<option>آمل</option>
+<option>قائم‌شهر</option>
+<option>نوشهر</option>
+<option>چالوس</option>
+<option>تنکابن</option>
+<option>بابلسر</option>
+<option>بهشهر</option>
+<option>رامسر</option>
+<option>محمودآباد</option>
+<option>نکا</option>
+
+
+<option>اراک</option>
+<option>ساوه</option>
+<option>خمین</option>
+<option>محلات</option>
+<option>دلیجان</option>
+<option>تفرش</option>
+<option>شازند</option>
+<option>آشتیان</option>
+
+<option>بندرعباس</option>
+<option>قشم</option>
+<option>کیش</option>
+<option>میناب</option>
+<option>بندر لنگه</option>
+<option>رودان</option>
+<option>حاجی‌آباد</option>
+<option>جاسک</option>
+<option>پارسیان</option>
+
+
+<option>همدان</option>
+<option>ملایر</option>
+<option>نهاوند</option>
+<option>رزن</option>
+<option>اسدآباد</option>
+<option>تویسرکان</option>
+<option>کبودرآهنگ</option>
+
+
+<option>یزد</option>
+<option>میبد</option>
+<option>اردکان</option>
+<option>مهریز</option>
+<option>بافق</option>
+<option>اشکذر</option>
+<option>تفت</option>
+<option>ابرکوه</option>
+
+</datalist>
+     
+        <div class="input-box">
+<span class="input-icon" aria-hidden="true">&#x1F464;</span>
+          <input type="text" placeholder="نام" aria-label="نام" required name="conent" />
+        </div>
+
+        <div class="input-box">
+<span class="input-icon" aria-hidden="true">&#x1F464;</span>
+          <input
+            type="text"
+            placeholder="نام خانوادگی"
+            required
+            aria-label="نام خانوادگی"
+            name="conten"
+          />
+        </div>
+
+        <div class="input-box">
+<span class="input-icon" aria-hidden="true">&#x1F4DE;</span>
+          <input type="tel" placeholder="شماره تلفن" aria-label="شماره تلفن" required name="contet" />
+        </div>
+
+        <div class="input-box">
+<span class="input-icon" aria-hidden="true">&#x1F522;</span>
+          <input
+            type="number"
+            placeholder="سن"
+            required
+            aria-label="سن"
+            name="ontent"
+            min="7"
+            max="40"
+          />
+        </div>
+
+        <div class="password-box">
+<span class="password-icon" aria-hidden="true">&#x1F512;</span>
+
+          <input
+            type="password"
+            id="password"
+            aria-label="رمز عبور"
+            placeholder="رمز عبور"
+            pattern="(?=.*[A-Z])(?=.*[0-9])(?=.*\.).{8,}"
+            title="رمز باید حداقل ۸ کاراکتر و شامل حرف بزرگ، عدد و نقطه باشد"
+            required
+          />
+
+<span class="eye" onclick="showPassword()" aria-label="نمایش رمز عبور" role="button">&#x1F441;&#xFE0F;</span>
+        </div>
+
+        <button type="submit">وورود به سایت</button>
+      </form>
+    </div>
+
+    <script>
+      function showPassword() {
+        let password = document.getElementById("password");
+
+        if (password.type === "password") {
+          password.type = "text";
+        } else {
+          password.type = "password";
+        }
+      }
+    </script>
+  </body>
 </html>
